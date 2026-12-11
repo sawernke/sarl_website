@@ -73,22 +73,21 @@ a:hover {
 }
 
 .site-nav .logo {
-  text-decoration: none;
-}
-
-.site-nav .logo-name {
-  font-weight: 700;
-  color: var(--heading);
-  font-size: 20px;
-  letter-spacing: 1px;
-  text-decoration: none;
-}
-
-.site-nav .logo-sub {
-  font-size: 12px;
-  color: var(--gold);
-  letter-spacing: 0.5px;
   display: block;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.site-nav .logo-img {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+
+/* Homepage nav has no logo (it's in the hero), so keep the links right-aligned */
+.nav-links,
+.hamburger {
+  margin-left: auto;
 }
 
 .nav-links {
@@ -161,14 +160,6 @@ a:hover {
   border-bottom: none;
 }
 
-.hero .site-nav .logo-name {
-  color: var(--gold-light);
-}
-
-.hero .site-nav .logo-sub {
-  color: rgba(255, 255, 255, 0.7);
-}
-
 @media (min-width: 769px) {
   .hero .nav-links a {
     color: rgba(255, 255, 255, 0.85);
@@ -190,6 +181,13 @@ a:hover {
   font-weight: 700;
   color: var(--gold-light);
   line-height: 1.2;
+}
+
+.hero-logo {
+  display: block;
+  width: 520px;
+  max-width: 100%;
+  height: auto;
 }
 
 .hero-subtitle {
@@ -436,6 +434,10 @@ a:hover {
     --padding: 16px;
   }
 
+  .site-nav .logo-img {
+    height: 34px;
+  }
+
   .hamburger {
     display: flex;
   }
@@ -487,6 +489,10 @@ a:hover {
 
   .hero-title {
     font-size: 24px;
+  }
+
+  .hero-logo {
+    width: 280px;
   }
 
   .page-title {
